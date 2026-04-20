@@ -21,11 +21,6 @@ AgroBot is an AI-based system designed to assist farmers in making smart agricul
 - templates → Frontend UI
 - static → Styling
 
-## 📷 Output
-(Add screenshots here)
-
-## ⚠️ Note
-This is a prototype model for academic purposes.
 
 ## 👨‍💻 Author
-Shubham
+Shubham Ugale
